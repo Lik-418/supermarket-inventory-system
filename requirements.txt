@@ -1,0 +1,6 @@
+# 超市库存与销售管理系统 - 依赖清单
+# 推荐版本（Streamlit Community Cloud 会自动按此文件安装）
+streamlit>=1.40.0,<2.0.0
+pandas>=2.2.0,<3.0.0
+plotly>=5.23.0,<7.0.0
+openpyxl>=3.1.0,<4.0.0
